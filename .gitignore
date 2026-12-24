@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.log
+.pytest_cache/
+.vscode/
+.idea/
+data/raw/
+data/processed/
+models/*.pkl
+models/*.joblib
+.DS_Store
